@@ -21,6 +21,4 @@ Open index.html in your browser.
 ## Student Information
 Name: Arslan Haider
 
-Roll Number: 2620599
-
 Course: ICT
